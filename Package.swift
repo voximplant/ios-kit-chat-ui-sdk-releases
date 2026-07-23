@@ -13,14 +13,14 @@ let package = Package(
         .package(
             name: "VoximplantKitChat",
             url: "https://github.com/voximplant/ios-kit-chat-sdk-releases.git",
-            .exact("1.2.1")
+            .exact("1.3.0")
         )
     ],
     targets: [
         .binaryTarget(
             name: "VoximplantKitChatUI",
-            url: "https://voximplant-releases.s3.eu-central-1.amazonaws.com/ios-kit-chat/ui/1.6.1/swiftpm/VoximplantKitChatUI.zip",
-            checksum: "37d2c0522bc04a8bb321436393d1f5fb8654f9ac4ece118fb324401e261e9159"),
+            url: "https://voximplant-releases.s3.eu-central-1.amazonaws.com/ios-kit-chat/ui/1.7.0/swiftpm/VoximplantKitChatUI.zip",
+            checksum: "249963b799529c87caf2114c83d8ae9519413d10e582b8c2cc776cce7e37898a"),
         .target(
             name: "VoximplantKitChatUITarget",
             dependencies: [
