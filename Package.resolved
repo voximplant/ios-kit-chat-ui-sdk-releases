@@ -1,0 +1,16 @@
+{
+  "object": {
+    "pins": [
+      {
+        "package": "VoximplantKitChat",
+        "repositoryURL": "https://github.com/voximplant/ios-kit-chat-sdk-releases.git",
+        "state": {
+          "branch": null,
+          "revision": "7aa1a8f7f34eef85586a9d7a7fb396cf5d815025",
+          "version": "1.4.0"
+        }
+      }
+    ]
+  },
+  "version": 1
+}
